@@ -6,44 +6,46 @@ Para este projeto, além de migrarmos do JSON para o JSON Server, vamos permitir
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Vítor Caitano de Morais
+- Matrícula: 926182
+- Proposta de projeto escolhida: Informações sobre discos colecionáveis
+- Breve descrição sobre seu projeto: O site, baseado em outros sistemas reais, agrupa alguns álbuns de música e informações sobre eles, focando em informações relevantes para quem busca esses discos para sua coleção de vinis.
 
 **Prints do trabalho**
 
 << DADOS DO DB.JSON (ENTIDADE PRINCIPAL E SECUNDÁRIA) >>
+A lista "albuns" lista todos os discos a serem exibidos na tela, enquanto "generos" guarda todos os gêneros musicais dos álbuns na lista.
 
 ```json
 {
-  "cidades": [
+  "albuns": [
     {
       "id": 1,
-      "nome": "Paris",
-      "descricao": "Capital francesa famosa por arte, gastronomia e arquitetura icônica.",
-      "conteudo": "Paris oferece museus de classe mundial, boulevards arborizados e cafés charmosos. Ideal para quem busca história, cultura e experiências gastronômicas.",
-      "pais": "França",
-      "destaque": true,
-      "data": "2025-03-30",
-      "imagemPrincipal": "img/paris.jpg"
+      "nome": "Ten",
+      "descricaoCurta": "Ten é o álbum de estreia da banda de rock estadunidense Pearl Jam. Lançado em 1991, o álbum se insere no contexto das bandas de Seattle e do subgênero Grunge, misturando elementos do Hard Rock clássico e do Metal de sua época",
+      "descricaoCompleta": "Ten foi lançado em 1991 e é o álbum de estreia do Pearl Jam, uma das principais bandas do movimento Grunge, subgênero do Rock surgido na cidade de Seattle EUA, oriundo da mistura de elementos do Hard Rock clássico, do Punk Rock e do Metal. O álbum captura o nascimento da banda, com os guitarristas Stone Gossard e Mike McCready se juntando ao baxista Jeff Ament depois de saírem de outras bandas locais, e encontrando Eddie Vedder como vocalista ideal para a banda, e o bateirista de curta passagem na banda Dave Kruser.<br><br>O vinil é um item clássico porém não raro, muito popular e um ícone do rock noventista, a capa e as faixas são altamente reconhecíveis entre os fãs do gênero, e o papel de disco de estreia o agrega valor para coleções.",
+      "capa": "assets/images/ten-capa.jpg",
+      "genero": "Rock",
+      "artista": "Pearl Jam",
+      "preco": 120.11,
+      "tags": ["Grunge", "Anos 90", "Estreia", "Clássico"],
+      "tiragemAntiga": false
     }
   ],
-  "atracoes": [
+  "generos": [
     {
       "id": 1,
-      "cidadeId": 1,
-      "nome": "Torre Eiffel",
-      "descricao": "Monumento símbolo de Paris com mirantes panorâmicos.",
-      "imagem": "img/atracoes/torre_eiffel.jpg"
+      "nome": "Rock"
     }
   ]
 }
 ```
 
 << COLOQUE A IMAGEM DA HOME AQUI >>
+![print pagina inicial](<public/assets/images/pagina inicial.png>)
 
 << COLOQUE A IMAGEM DA TELA DE DETALHES AQUI >>
+![print pagina detalhes](<public/assets/images/pagina de detalhes.png>)
 
 
 
