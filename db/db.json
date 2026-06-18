@@ -1,18 +1,142 @@
 {
-  "usuarios": [
+  "albuns": [
     {
-      "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
-      "login": "admin",
-      "senha": "123",
-      "nome": "Administrador do Sistema",
-      "email": "admin@abc.com"
+      "id": 1,
+      "nome": "Ten",
+      "descricaoCurta": "Ten é o álbum de estreia da banda de rock estadunidense Pearl Jam. Lançado em 1991, o álbum se insere no contexto das bandas de Seattle e do subgênero Grunge, misturando elementos do Hard Rock clássico e do Metal de sua época",
+      "descricaoCompleta": "Ten foi lançado em 1991 e é o álbum de estreia do Pearl Jam, uma das principais bandas do movimento Grunge, subgênero do Rock surgido na cidade de Seattle EUA, oriundo da mistura de elementos do Hard Rock clássico, do Punk Rock e do Metal. O álbum captura o nascimento da banda, com os guitarristas Stone Gossard e Mike McCready se juntando ao baxista Jeff Ament depois de saírem de outras bandas locais, e encontrando Eddie Vedder como vocalista ideal para a banda, e o bateirista de curta passagem na banda Dave Kruser.<br><br>O vinil é um item clássico porém não raro, muito popular e um ícone do rock noventista, a capa e as faixas são altamente reconhecíveis entre os fãs do gênero, e o papel de disco de estreia o agrega valor para coleções.",
+      "capa": "assets/images/ten-capa.jpg",
+      "genero": "Rock",
+      "artista": "Pearl Jam",
+      "preco": 120.11,
+      "tags": ["Grunge", "Anos 90", "Estreia", "Clássico"],
+      "tiragemAntiga": false
     },
     {
-      "id": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
-      "login": "user",
-      "senha": "123",
-      "nome": "Usuario Comum",
-      "email": "user@abc.com"
+      "id": 2,
+      "nome": "Revolver",
+      "descricaoCurta": "Revolver é o sétimo álbum de estúdio da banda britânica The Beatles. Publicado em 1966, o disco é amplamente considerado um dos pontos de virada mais importantes da história da música popular, marcando o início da fase psicodélica do quarteto.",
+      "descricaoCompleta": "Revolver é o sétimo álbum de estúdio dos Beatles, lançado em 1966, e representa o ápice da transição da banda das apresentações ao vivo para o experimentalismo de estúdio. Sob a produção de George Martin, o álbum introduziu técnicas revolucionárias de gravação, como loops de fita, engenharia de som reversa e o uso de instrumentos exóticos como a cítara, moldando o nascimento do Rock Psicodélico e do Pop moderno.<br><br>O vinil deste álbum é uma peça indispensável para qualquer colecionador. Por ser um dos discos mais influentes da discografia da banda, reedições modernas e prensagens da época possuem alta procura. Edições em perfeitas condições ou tiragens originais mono dos anos 60 alcançam valores altos no mercado, tornando este título um pilar de prestígio para uma coleção.",
+      "capa": "assets/images/revolver-capa.jpg",
+      "genero": "Rock",
+      "artista": "The Beatles",
+      "preco": 535.70,
+      "tags": ["Experimental", "Anos 60", "Clássico", "Mono"],
+      "tiragemAntiga": true
+    },
+    {
+      "id": 3,
+      "nome": "Clube da Esquina",
+      "descricaoCurta": "Clube da Esquina é um álbum de estúdio duplo dos músicos brasileiros Milton Nascimento e Lô Borges. Lançado em 1972, o disco é um marco da Música Popular Brasileira, fundindo MPB, rock psicodélico, jazz e música folclórica regional.",
+      "descricaoCompleta": "Clube da Esquina foi lançado em 1972 e é um álbum de estúdio duplo assinado por Milton Nascimento e Lô Borges, servindo também como nome do movimento musical mineiro que reuniu artistas como Beto Guedes, Toninho Horta e Fernando Brant. Gravado no Rio de Janeiro, o projeto alcançou relevância internacional pela complexidade de seus arranjos e pela fusão única de gêneros, que vão do rock progressivo às tradições de Minas Gerais.<br><br>No formato vinil, o álbum possui um histórico de alta demanda no mercado de colecionadores, tanto no Brasil quanto no exterior. Por se tratar originalmente de um LP duplo, os valores variam significativamente entre as prensagens da época (da gravadora Odeon) e as reedições modernas de alta gramatura, sendo que os exemplares dos anos 70 em bom estado de conservação apresentam menor disponibilidade e maior valor de catálogo.",
+      "capa": "assets/images/esquina-capa.jpg",
+      "genero": "MPB",
+      "artista": "Clube da Esquina",
+      "preco": 1300.00,
+      "tags": ["Nacional", "Duplo", "Anos 70", "Raridade"],
+      "tiragemAntiga": true
+    },
+    {
+      "id": 4,
+      "nome": "Use Your Illusion II",
+      "descricaoCurta": "Use Your Illusion II é o terceiro álbum de estúdio da banda estadunidense de hard rock Guns N' Roses. Lançado em 1991, em conjunto com o seu volume irmão, o disco marca o ápice da ambição e grandiosidade musical do grupo.",
+      "descricaoCompleta": "Use Your Illusion II foi lançado em 1991 simultaneamente com o volume I, alcançando imediatamente o topo das paradas globais. Mais melancólico, político e experimental que o primeiro volume, o álbum traz composições longas e complexas que incorporam piano, sintetizadores e arranjos orquestrais, destacando-se por faixas emblemáticas como You Could Be Mine, tema do filme O Exterminador do Futuro 2, a épica Civil War e a releitura de Knockin' on Heaven's Door.<br><br>No mercado de colecionadores de vinil, o álbum possui comportamento estável e alta procura histórica por ser um dos lançamentos mais imponentes do rock dos anos 90. Por ter sido originalmente concebido como um LP duplo, as prensagens da época — reconhecidas pelos detalhes em azul na arte da capa — possuem alto valor de catálogo. O mercado atual é amplamente abastecido por reedições comemorativas de alta gramatura, que atendem à constante demanda tanto de novos entusiastas quanto de colecionadores tradicionais.",
+      "capa": "assets/images/ilusion-capa.jpg",
+      "genero": "Rock",
+      "artista": "Guns N' Roses",
+      "preco": 270.92,
+      "tags": ["Hard Rock", "Anos 90", "Duplo", "Clássico"],
+      "tiragemAntiga": true
+    },
+    {
+      "id": 5,
+      "nome": "Arthur Verocai",
+      "descricaoCurta": "Arthur Verocai é o álbum de estreia homônimo do compositor, arranjador e músico brasileiro Arthur Verocai. Lançado em 1972, o disco é uma obra-prima que une bossa nova, jazz, funk e psicodelia com arranjos de cordas e metais complexos.",
+      "descricaoCompleta": "Arthur Verocai foi lançado em 1972 e é o álbum de estreia do arranjador carioca, produzido após o seu envolvimento em festivais de música e produções televisivas. O álbum, que conta com a participação de músicos como Ivan Lins e a banda Som Imaginário, não obteve sucesso comercial imediato na época, levando o artista a se afastar do mercado fonográfico por décadas. Contudo, o trabalho foi redescoberto nos anos 2000 por produtores internacionais de hip-hop, tornando-se uma das obras mais influentes e sampleadas da música brasileira.<br><br>No mercado de vinil, este título carrega um comportamento atípico devido ao seu status de cult. As prensagens originais de 1972 pela gravadora Continental são extremamente escassas e registram alguns dos valores mais altos do colecionismo nacional. O mercado atual é majoritariamente abastecido por reedições oficiais, nacionais e importadas, que buscam suprir a constante procura por parte de DJs e entusiastas de jazz e música brasileira.",
+      "capa": "assets/images/arthur-capa.jpg",
+      "genero": "MPB",
+      "artista": "Arthur Verocai",
+      "preco": 312.77,
+      "tags": ["Nacional", "Jazz-Samba", "Anos 70", "Cult"],
+      "tiragemAntiga": false
+    },
+    {
+      "id": 6,
+      "nome": "Ok Computer",
+      "descricaoCurta": "OK Computer é o terceiro álbum de estúdio da banda britânica de rock alternativo Radiohead. Lançado em 1997, o disco é considerado um marco cultural por antecipar as angústias da virada do milênio, a alienação moderna e o avanço da era digital.",
+      "descricaoCompleta": "OK Computer foi lançado em 1997 e representa um ponto de ruptura na carreira do Radiohead, que se distanciou do som mais direto do guitar pop dos anos 90 para abraçar uma produção densa, melancólica e experimental. Gravado em uma mansão histórica em Bath, o álbum combina texturas eletrônicas, arranjos de cordas dissonantes e letras abstratas que abordam o isolamento social e o consumismo, sendo aclamado pela crítica mundial como uma das maiores obras de sua geração.<br><br>No cenário de colecionadores de vinil, o álbum mantém uma busca regular e estável por se tratar de um clássico moderno do rock alternativo. Diferente de obras dos anos 70, sua circulação original em LP coincidiu com o período de baixa do formato físico de vinil no mercado fonográfico, o que torna as prensagens originais europeias de 1997 itens de catálogo restrito. Atualmente, o mercado é amplamente atendido pelas reedições duplas remasterizadas em 180g.",
+      "capa": "assets/images/okcomputer-capa.jpg",
+      "genero": "Rock",
+      "artista": "Radiohead",
+      "preco": 167.26,
+      "tags": ["Alternativo", "Anos 90", "Duplo", "Experimental"],
+      "tiragemAntiga": false
+    },
+    {
+      "id": 7,
+      "nome": "Dark Side of the Moon",
+      "descricaoCurta": "The Dark Side of the Moon é o oitavo álbum de estúdio da banda britânica de rock progressivo Pink Floyd. Lançado em 1973, o disco é um dos maiores fenômenos comerciais e artísticos da história da música, explorando temas como o tempo, a ganância e a saúde mental.",
+      "descricaoCompleta": "The Dark Side of the Moon foi lançado em 1973 e marcou o auge da maturidade musical do Pink Floyd. Gravado nos estúdios Abbey Road utilizando as tecnologias de gravação de canais mais avançadas da época, o álbum funciona como uma peça contínua, unindo rock progressivo, sintetizadores analógicos, efeitos sonoros do cotidiano e vocais de apoio marcantes. A obra permaneceu nas paradas de sucesso por mais de uma década, consolidando-se como um pilar da cultura pop global.<br><br>No universo do vinil, o disco possui um comportamento mercadológico muito específico devido à sua escala massiva de produção. Por ter vendido dezenas de milhões de cópias, exemplares de prensagens posteriores e reedições são facilmente encontrados no mercado de usados e novos. No entanto, as primeiras prensagens britânicas de 1973 — identificadas pelo triângulo azul sólido no selo do disco — são itens de alta raridade e valor elevado entre colecionadores de catálogo.",
+      "capa": "assets/images/darksidemoon-capa.jpg",
+      "genero": "Rock",
+      "artista": "Pink Floyd",
+      "preco": 523.88,
+      "tags": ["Progressivo", "Anos 70", "Clássico", "Conceitual"],
+      "tiragemAntiga": true
+    },
+    {
+      "id": 8,
+      "nome": "Thriller",
+      "descricaoCurta": "Thriller é o sexto álbum de estúdio do cantor e compositor estadunidense Michael Jackson. Lançado em 1982, o disco quebrou barreiras raciais na música pop, revolucionou o formato dos videoclipes e se tornou o álbum mais vendido de todos os tempos.",
+      "descricaoCompleta": "Thriller foi lançado em 1982 e consolidou Michael Jackson como o Rei do Pop. Produzido por Quincy Jones, o álbum refinou a mistura de pop, pós-disco, rock e funk, gerando sete compactos de sucesso estrondoso, como Billie Jean, Beat It e a faixa-título. O projeto transformou a indústria fonográfica global, estabelecendo novos padrões de produção musical, marketing e alcance comercial através da televisão e de performances coreografadas.<br><br>No mercado de vinil, devido ao volume massivo de cópias fabricadas globalmente desde a década de 1980, o álbum apresenta alta disponibilidade. Prensagens da época em bom estado de conservação são comuns em sebos e lojas de usados, mantendo um valor de mercado acessível. Reedições comemorativas modernas também abastecem o mercado regularmente, mantendo a procura e o preço do título estáveis em plataformas de catalogação.",
+      "capa": "assets/images/thriller-capa.jpg",
+      "genero": "Pop",
+      "artista": "Michael Jackson",
+      "preco": 107.74,
+      "tags": ["Funk-Pop", "Anos 80", "Histórico", "Mais Vendido"],
+      "tiragemAntiga": true
+    },
+    {
+      "id": 9,
+      "nome": "Construção",
+      "descricaoCurta": "Construção é o quinto álbum de estúdio do cantor e compositor brasileiro Chico Buarque. Lançado em 1971, o disco é amplamente apontado como uma das maiores obras da MPB, marcado por críticas sociais veladas e arranjos orquestrais densos sob o regime militar.",
+      "descricaoCompleta": "Construção foi lançado em 1971, em um dos períodos mais severos da ditadura militar brasileira, logo após o retorno de Chico Buarque de seu exílio na Itália. O álbum destaca-se pela alta sofisticação lírica e técnica, como na faixa-título, onde todas as frases terminam em palavras proparoxítonas, e pelos arranjos inovadores do maestro Rogério Duprat. A obra reflete o clima de tensão da época, misturando o samba à densidade de construções sonoras quase cinematográficas.<br><br>No universo dos colecionadores de vinil, o disco mantém uma demanda constante e histórica. As prensagens originais de 1971 pela gravadora Philips, que trazem o selo azul e a capa compacta de papelão fosco, possuem valor de catálogo elevado quando preservadas sem desgastes. Por ser um título fundamental para a compreensão da música engajada latino-americana, o mercado de usados é rotineiramente movimentado, existindo também reedições em alta gramatura que suprem o público interessado em cópias novas.",
+      "capa": "assets/images/construcao-capa.jpg",
+      "genero": "Samba",
+      "artista": "Chico Buarque",
+      "preco": 299.13,
+      "tags": ["Nacional", "Histórico", "Anos 70", "Samba-Canção"],
+      "tiragemAntiga": true
+    },
+    {
+      "id": 10,
+      "nome": "Currents",
+      "descricaoCurta": "Currents é o terceiro álbum de estúdio do projeto musical australiano Tame Impala, liderado por Kevin Parker. Lançado em 2015, o disco marca uma transição estilística do rock psicodélico para uma sonoridade mais voltada ao pop psicodélico, disco e R&B.",
+      "descricaoCompleta": "Currents foi lançado em 2015 e representa um marco de virada na carreira de Kevin Parker, que escreveu, gravou, executou e produziu o álbum inteiramente de forma isolada. O trabalho foca em temas de transformação pessoal, relacionamentos e amadurecimento, substituindo o foco nas guitarras distorcidas por sintetizadores analógicos dos anos 80, batidas eletrônicas e linhas de baixo marcantes. O álbum foi aclamado internacionalmente, gerando sucessos como The Less I Know the Better e expandindo o alcance do projeto para o grande público mainstream.<br><br>No mercado de vinil, o álbum possui um comportamento de alta e constante rotatividade por ser um clássico contemporâneo amplamente procurado pelo público mais jovem e por entusiastas da produção de áudio moderna. Por ser um lançamento originalmente concebido na era do renascimento do vinil, o disco foi editado principalmente em formato de LP duplo para preservar a fidelidade dos graves e sintetizadores, mantendo uma oferta regular de reedições e edições coloridas que estabilizam o seu preço de catálogo.",
+      "capa": "assets/images/currents-capa.jpg",
+      "genero": "Pop",
+      "artista": "Tame Impala",
+      "preco": 185.51,
+      "tags": ["Synth-Pop", "Anos 2010", "Duplo", "Indie"],
+      "tiragemAntiga": false
+    }
+  ],
+  "generos": [
+    {
+      "id": 1,
+      "nome": "Rock"
+    },
+    {
+      "id": 2,
+      "nome": "MPB"
+    },
+    {
+      "id": 3,
+      "nome": "Pop"
+    },
+    {
+      "id": 4,
+      "nome": "Samba"
     }
   ]
 }
